@@ -1,0 +1,1927 @@
+{
+ "about": "Made by scripts/tag-library/from-catalogue.mjs from data/model-picks.json: the models the export places per OSM tag and region. yaw: degrees added to the direction a model should face. Read by services/tagModels.js.",
+ "tags": {
+  "amenity=bench": {
+   "any": [
+    {
+     "shape": "/levels/east_coast_usa/art/shapes/clutter/clutter_city_bench_wood.dae",
+     "yaw": 90,
+     "size": [
+      2,
+      0.56,
+      0.85
+     ],
+     "box": [
+      -1,
+      -0.36,
+      0,
+      1,
+      0.21,
+      0.85
+     ]
+    }
+   ]
+  },
+  "highway=bus_stop#shelter": {
+   "any": [
+    {
+     "shape": "/levels/west_coast_usa/art/shapes/objects/busstop.dae",
+     "yaw": 0,
+     "size": [
+      1.58,
+      3.52,
+      3.73
+     ],
+     "box": [
+      -0.79,
+      -1.76,
+      -0.46,
+      0.79,
+      1.76,
+      3.27
+     ]
+    }
+   ],
+   "north-america": [
+    {
+     "shape": "/levels/west_coast_usa/art/shapes/buildings/busstop_wca.dae",
+     "yaw": 0,
+     "size": [
+      1.43,
+      4.15,
+      3.14
+     ],
+     "box": [
+      -0.71,
+      -2.06,
+      -0.54,
+      0.71,
+      2.08,
+      2.6
+     ]
+    },
+    {
+     "shape": "/levels/west_coast_usa/art/shapes/objects/busstop.dae",
+     "yaw": 0,
+     "size": [
+      1.58,
+      3.52,
+      3.73
+     ],
+     "box": [
+      -0.79,
+      -1.76,
+      -0.46,
+      0.79,
+      1.76,
+      3.27
+     ]
+    }
+   ],
+   "europe": [
+    {
+     "shape": "/levels/italy/art/shapes/buildings/italy_city_busstop.dae",
+     "yaw": 90,
+     "size": [
+      6.1,
+      2.61,
+      3.79
+     ],
+     "box": [
+      -3.05,
+      -1.58,
+      -0.25,
+      3.05,
+      1.03,
+      3.54
+     ]
+    }
+   ],
+   "tropical": [
+    {
+     "shape": "/art/shapes/objects/s_busstop_jri.dae",
+     "yaw": 180,
+     "size": [
+      2.14,
+      3.08,
+      2.99
+     ],
+     "box": [
+      -1.22,
+      -1.55,
+      -0.2,
+      0.92,
+      1.53,
+      2.79
+     ]
+    }
+   ]
+  },
+  "highway=bus_stop": {
+   "any": [
+    {
+     "shape": "/art/shapes/objects/s_sign_busstop.dae",
+     "yaw": 180,
+     "size": [
+      0.56,
+      0.37,
+      3.95
+     ],
+     "box": [
+      -0.08,
+      -0.18,
+      -0.34,
+      0.48,
+      0.19,
+      3.6
+     ]
+    }
+   ]
+  },
+  "amenity=post_box": {
+   "any": [
+    {
+     "shape": "/levels/italy/art/shapes/buildings/italy_clutter_mailboxstand.dae",
+     "yaw": 90,
+     "size": [
+      0.66,
+      0.29,
+      1.6
+     ],
+     "box": [
+      -0.33,
+      -0.16,
+      0,
+      0.33,
+      0.14,
+      1.6
+     ]
+    }
+   ],
+   "north-america": [
+    {
+     "shape": "/levels/west_coast_usa/art/shapes/objects/postbox_blue.dae",
+     "yaw": 0,
+     "size": [
+      0.58,
+      0.64,
+      1.62
+     ],
+     "box": [
+      -0.33,
+      -0.32,
+      -0.09,
+      0.25,
+      0.32,
+      1.53
+     ]
+    }
+   ]
+  },
+  "leisure=picnic_table": {
+   "any": [
+    {
+     "shape": "/levels/Utah/art/shapes/buildings/ut_picnic_table_a.dae",
+     "yaw": 90,
+     "size": [
+      2,
+      1.43,
+      0.86
+     ],
+     "box": [
+      -1,
+      -0.71,
+      0,
+      1,
+      0.71,
+      0.86
+     ]
+    }
+   ],
+   "europe": [
+    {
+     "shape": "/levels/italy/art/shapes/buildings/italy_clutter_pwood_table.dae",
+     "yaw": 90,
+     "size": [
+      1.8,
+      1.34,
+      0.72
+     ],
+     "box": [
+      -0.9,
+      -0.67,
+      0,
+      0.9,
+      0.67,
+      0.72
+     ]
+    }
+   ]
+  },
+  "man_made=flagpole": {
+   "any": [
+    {
+     "shape": "/levels/Utah/art/shapes/buildings/flag_pole.dae",
+     "yaw": 0,
+     "size": [
+      0.5,
+      0.5,
+      10.84
+     ],
+     "box": [
+      -0.25,
+      -0.25,
+      0.03,
+      0.25,
+      0.25,
+      10.87
+     ]
+    }
+   ]
+  },
+  "amenity=recycling": {
+   "any": [
+    {
+     "shape": "/levels/italy/art/shapes/buildings/italy_clutter_sorting_bin.dae",
+     "yaw": 90,
+     "size": [
+      0.56,
+      0.62,
+      0.97
+     ],
+     "box": [
+      -0.28,
+      -0.29,
+      0,
+      0.28,
+      0.33,
+      0.98
+     ]
+    }
+   ],
+   "north-america": [
+    {
+     "shape": "/levels/Utah/art/shapes/buildings/ut_recycle_bin.dae",
+     "yaw": 90,
+     "size": [
+      1.62,
+      0.78,
+      1.48
+     ],
+     "box": [
+      -0.81,
+      -0.38,
+      0,
+      0.81,
+      0.39,
+      1.48
+     ]
+    }
+   ]
+  },
+  "tourism=information": {
+   "north-america": [
+    {
+     "shape": "/levels/Utah/art/shapes/clutter/ut_sign_tourism_1.dae",
+     "yaw": 90,
+     "size": [
+      1.15,
+      0.43,
+      1.57
+     ],
+     "box": [
+      -0.57,
+      -0.21,
+      -0.37,
+      0.57,
+      0.22,
+      1.2
+     ]
+    }
+   ]
+  },
+  "amenity=waste_disposal": {
+   "any": [
+    {
+     "shape": "/art/shapes/garage_and_dealership/Clutter/italy_clutter_dumpster.dae",
+     "yaw": 90,
+     "size": [
+      1.57,
+      0.83,
+      1.2
+     ],
+     "box": [
+      -0.78,
+      -0.42,
+      0,
+      0.78,
+      0.41,
+      1.2
+     ]
+    }
+   ]
+  },
+  "man_made=street_cabinet": {
+   "any": [
+    {
+     "shape": "/levels/italy/art/shapes/buildings/electric_box_big.dae",
+     "yaw": -90,
+     "size": [
+      0.56,
+      0.44,
+      1.04
+     ],
+     "box": [
+      -0.04,
+      -0.36,
+      0,
+      0.52,
+      0.08,
+      1.04
+     ]
+    }
+   ]
+  },
+  "amenity=shelter": {
+   "any": [
+    {
+     "shape": "/levels/Utah/art/shapes/buildings/ut_BBQ_roof_a.dae",
+     "yaw": -90,
+     "size": [
+      5.7,
+      5.87,
+      3.56
+     ],
+     "box": [
+      -2.85,
+      -2.94,
+      -0.5,
+      2.85,
+      2.93,
+      3.06
+     ]
+    },
+    {
+     "shape": "/levels/Utah/art/shapes/buildings/ut_BBQ_roof_b.dae",
+     "yaw": -90,
+     "size": [
+      4.69,
+      6.94,
+      3.56
+     ],
+     "box": [
+      -2.35,
+      -3.47,
+      -0.5,
+      2.34,
+      3.47,
+      3.06
+     ]
+    }
+   ]
+  },
+  "amenity=shelter#transport": {
+   "any": [
+    {
+     "shape": "/art/shapes/objects/s_busstop_wcu.dae",
+     "yaw": 180,
+     "size": [
+      1.6,
+      3.88,
+      3.12
+     ],
+     "box": [
+      -1.17,
+      -1.94,
+      -0.27,
+      0.43,
+      1.94,
+      2.85
+     ]
+    }
+   ],
+   "north-america": [
+    {
+     "shape": "/levels/Utah/art/shapes/buildings/busstop_utah.dae",
+     "yaw": 0,
+     "size": [
+      1.43,
+      4.15,
+      3.14
+     ],
+     "box": [
+      -0.71,
+      -2.06,
+      -0.54,
+      0.71,
+      2.08,
+      2.6
+     ]
+    }
+   ],
+   "europe": [
+    {
+     "shape": "/levels/italy/art/shapes/buildings/italy_city_busstop.dae",
+     "yaw": 90,
+     "size": [
+      6.1,
+      2.61,
+      3.79
+     ],
+     "box": [
+      -3.05,
+      -1.58,
+      -0.25,
+      3.05,
+      1.03,
+      3.54
+     ]
+    },
+    {
+     "shape": "/art/shapes/objects/s_busstop_it.dae",
+     "yaw": 180,
+     "size": [
+      1.76,
+      4.43,
+      3.11
+     ],
+     "box": [
+      -0.93,
+      -2.21,
+      -0.29,
+      0.84,
+      2.22,
+      2.82
+     ]
+    }
+   ]
+  },
+  "amenity=toilets": {
+   "any": [
+    {
+     "shape": "/levels/hirochi_raceway/art/shapes/objects/toilet.dae",
+     "yaw": 90,
+     "size": [
+      1.21,
+      1.16,
+      2.46
+     ],
+     "box": [
+      -0.6,
+      -0.58,
+      -0.07,
+      0.61,
+      0.58,
+      2.38
+     ]
+    }
+   ]
+  },
+  "historic=memorial": {
+   "any": [
+    {
+     "shape": "/levels/italy/art/shapes/buildings/italy_castle_statue.dae",
+     "yaw": 0,
+     "size": [
+      1.42,
+      1.42,
+      2.84
+     ],
+     "box": [
+      -0.71,
+      -0.71,
+      -0.01,
+      0.71,
+      0.71,
+      2.83
+     ]
+    }
+   ]
+  },
+  "tourism=artwork": {
+   "any": [
+    {
+     "shape": "/levels/italy/art/shapes/buildings/italy_castle_statue.dae",
+     "yaw": 0,
+     "size": [
+      1.42,
+      1.42,
+      2.84
+     ],
+     "box": [
+      -0.71,
+      -0.71,
+      -0.01,
+      0.71,
+      0.71,
+      2.83
+     ]
+    }
+   ]
+  },
+  "man_made=mast": {
+   "any": [
+    {
+     "shape": "/levels/west_coast_usa/art/shapes/buildings/celltower.dae",
+     "yaw": 0,
+     "size": [
+      5.46,
+      4.9,
+      28.94
+     ],
+     "box": [
+      -2.74,
+      -1.81,
+      -0.02,
+      2.72,
+      3.09,
+      28.91
+     ]
+    }
+   ],
+   "europe": [
+    {
+     "shape": "/levels/italy/art/shapes/buildings/italy_bld_antenna.dae",
+     "yaw": 0,
+     "size": [
+      3.7,
+      3.68,
+      29.96
+     ],
+     "box": [
+      -1.85,
+      -1.84,
+      -0.42,
+      1.85,
+      1.84,
+      29.54
+     ]
+    }
+   ]
+  },
+  "man_made=mast#lighting": {
+   "any": [
+    {
+     "shape": "/levels/driver_training/art/shapes/buildings/s_light_pole_high_mast.dae",
+     "yaw": 0,
+     "size": [
+      0.9,
+      0.84,
+      18.3
+     ],
+     "box": [
+      -0.45,
+      -0.44,
+      -0.27,
+      0.45,
+      0.4,
+      18.03
+     ]
+    }
+   ]
+  },
+  "man_made=tower": {
+   "any": [
+    {
+     "shape": "/levels/west_coast_usa/art/shapes/buildings/antenna.dae",
+     "yaw": 0,
+     "size": [
+      12.19,
+      12.19,
+      64.32
+     ],
+     "box": [
+      -6.09,
+      -6.09,
+      -3.18,
+      6.1,
+      6.1,
+      61.15
+     ]
+    }
+   ]
+  },
+  "man_made=tower#observation": {
+   "any": [
+    {
+     "shape": "/levels/small_island/art/shapes/buildings/si_res_observatory.dae",
+     "yaw": 0,
+     "size": [
+      9.08,
+      7.95,
+      11.9
+     ],
+     "box": [
+      -4.55,
+      -2.57,
+      -5.05,
+      4.53,
+      5.38,
+      6.86
+     ]
+    }
+   ]
+  },
+  "man_made=petroleum_well": {
+   "any": [
+    {
+     "shape": "/levels/west_coast_usa/art/shapes/objects/pumpjack_a.dae",
+     "yaw": 0,
+     "size": [
+      4.07,
+      15.59,
+      10.47
+     ],
+     "box": [
+      -2.03,
+      -10.5,
+      -1.7,
+      2.03,
+      5.09,
+      8.76
+     ]
+    },
+    {
+     "shape": "/levels/west_coast_usa/art/shapes/objects/industrial_pumpjack.dae",
+     "yaw": 0,
+     "size": [
+      4.15,
+      15.55,
+      13.09
+     ],
+     "box": [
+      -2.11,
+      -10.46,
+      -1.22,
+      2.03,
+      5.09,
+      11.86
+     ]
+    }
+   ]
+  },
+  "amenity=bicycle_parking": {
+   "any": [
+    {
+     "shape": "/levels/east_coast_usa/art/shapes/clutter/clutter_city_bike_stand.dae",
+     "yaw": 90,
+     "size": [
+      4.16,
+      0.64,
+      1.16
+     ],
+     "box": [
+      -2.08,
+      -0.32,
+      0,
+      2.08,
+      0.32,
+      1.16
+     ]
+    }
+   ]
+  },
+  "tourism=artwork#sculpture": {
+   "any": [
+    {
+     "shape": "/levels/italy/art/shapes/buildings/italy_castle_statue.dae",
+     "yaw": 0,
+     "size": [
+      1.42,
+      1.42,
+      2.84
+     ],
+     "box": [
+      -0.71,
+      -0.71,
+      -0.01,
+      0.71,
+      0.71,
+      2.83
+     ]
+    },
+    {
+     "shape": "/levels/jungle_rock_island/art/shapes/buildings/jri_observatory_statue.dae",
+     "yaw": 0,
+     "scale": 0.45,
+     "size": [
+      2.7,
+      2.34,
+      2.308
+     ],
+     "box": [
+      -1.35,
+      -1.17,
+      -0.243,
+      1.35,
+      1.17,
+      2.066
+     ]
+    }
+   ]
+  },
+  "power=generator#wind": {
+   "any": [
+    {
+     "shape": "/levels/driver_training/art/shapes/objects/turbine.dae",
+     "yaw": 90,
+     "size": [
+      43.71,
+      15.8,
+      97.19
+     ],
+     "box": [
+      -14.83,
+      -6.46,
+      -25,
+      28.88,
+      9.34,
+      72.19
+     ],
+     "lift": 25
+    }
+   ]
+  },
+  "man_made=water_tower": {
+   "any": [
+    {
+     "shape": "/levels/automation_test_track/art/shapes/buildings/s_industrial_watertower.dae",
+     "yaw": 0,
+     "size": [
+      7,
+      7,
+      25.82
+     ],
+     "box": [
+      -3.5,
+      -3.5,
+      -1.29,
+      3.5,
+      3.5,
+      24.53
+     ]
+    }
+   ],
+   "north-america": [
+    {
+     "shape": "/levels/west_coast_usa/art/shapes/objects/industrial_watertower.dae",
+     "yaw": 0,
+     "size": [
+      7.01,
+      7,
+      26.16
+     ],
+     "box": [
+      -3.5,
+      -3.5,
+      -1.29,
+      3.51,
+      3.5,
+      24.87
+     ]
+    }
+   ]
+  },
+  "advertising=billboard": {
+   "any": [
+    {
+     "shape": "/levels/hirochi_raceway/art/shapes/objects/billboard_10x5.dae",
+     "yaw": 90,
+     "size": [
+      11.73,
+      0.39,
+      10.34
+     ],
+     "box": [
+      -5.87,
+      -0.12,
+      -4.4,
+      5.87,
+      0.26,
+      5.94
+     ],
+     "lift": 4.4
+    }
+   ],
+   "north-america": [
+    {
+     "shape": "/levels/west_coast_usa/art/shapes/objects/dragbillboard.dae",
+     "yaw": 90,
+     "size": [
+      8,
+      0.53,
+      11.95
+     ],
+     "box": [
+      -4,
+      -0.15,
+      0,
+      4,
+      0.39,
+      11.95
+     ]
+    }
+   ]
+  },
+  "tourism=picnic_site": {
+   "any": [
+    {
+     "shape": "/levels/Utah/art/shapes/buildings/ut_picnic_table_a.dae",
+     "yaw": 90,
+     "size": [
+      2,
+      1.43,
+      0.86
+     ],
+     "box": [
+      -1,
+      -0.71,
+      0,
+      1,
+      0.71,
+      0.86
+     ]
+    }
+   ],
+   "europe": [
+    {
+     "shape": "/levels/italy/art/shapes/buildings/italy_clutter_pwood_table.dae",
+     "yaw": 90,
+     "size": [
+      1.8,
+      1.34,
+      0.72
+     ],
+     "box": [
+      -0.9,
+      -0.67,
+      0,
+      0.9,
+      0.67,
+      0.72
+     ]
+    }
+   ]
+  },
+  "man_made=storage_tank": {
+   "any": [
+    {
+     "shape": "/levels/west_coast_usa/art/shapes/buildings/s_oil_ref_tank_sml.dae",
+     "yaw": 0,
+     "size": [
+      12.23,
+      12.11,
+      16.02
+     ],
+     "box": [
+      -6.15,
+      -6.03,
+      -0.99,
+      6.08,
+      6.08,
+      15.03
+     ]
+    }
+   ]
+  }
+ },
+ "objects": {
+  "busShelter": {
+   "tag": "highway=bus_stop",
+   "when": {
+    "shelter": [
+     "yes"
+    ]
+   },
+   "pick": "highway=bus_stop#shelter",
+   "face": "road",
+   "item": "busStops",
+   "cap": 2000,
+   "beside": 1.6
+  },
+  "busStopSign": {
+   "tag": "highway=bus_stop",
+   "unless": {
+    "shelter": [
+     "yes"
+    ]
+   },
+   "pick": "highway=bus_stop",
+   "face": "road",
+   "item": "busStops",
+   "cap": 4000,
+   "beside": 0.8
+  },
+  "postBox": {
+   "tag": "amenity=post_box",
+   "pick": "amenity=post_box",
+   "face": "road",
+   "item": "postBoxes",
+   "cap": 2000,
+   "beside": 0.8
+  },
+  "picnicTable": {
+   "tag": "leisure=picnic_table",
+   "pick": "leisure=picnic_table",
+   "face": "road",
+   "item": "benches",
+   "cap": 3000,
+   "beside": 1.5
+  },
+  "flagpole": {
+   "tag": "man_made=flagpole",
+   "pick": "man_made=flagpole",
+   "face": "none",
+   "item": "flagpoles",
+   "cap": 2000,
+   "beside": 0.8
+  },
+  "recyclingBin": {
+   "tag": "amenity=recycling",
+   "unless": {
+    "recycling_type": [
+     "centre"
+    ]
+   },
+   "pick": "amenity=recycling",
+   "face": "road",
+   "item": "bins",
+   "cap": 3000,
+   "beside": 0.9
+  },
+  "infoBoard": {
+   "tag": "tourism=information",
+   "when": {
+    "information": [
+     "board",
+     "map"
+    ]
+   },
+   "pick": "tourism=information",
+   "face": "road",
+   "item": "infoBoards",
+   "cap": 2000,
+   "beside": 1
+  },
+  "dumpster": {
+   "tag": "amenity=waste_disposal",
+   "pick": "amenity=waste_disposal",
+   "face": "road",
+   "item": "bins",
+   "cap": 3000,
+   "beside": 0.8,
+   "offBuildings": true
+  },
+  "streetCabinet": {
+   "tag": "man_made=street_cabinet",
+   "pick": "man_made=street_cabinet",
+   "face": "road",
+   "item": "streetCabinets",
+   "cap": 3000,
+   "beside": 0.6,
+   "offBuildings": true
+  },
+  "transportShelter": {
+   "tag": "amenity=shelter",
+   "when": {
+    "shelter_type": [
+     "public_transport"
+    ]
+   },
+   "pick": "amenity=shelter#transport",
+   "face": "road",
+   "item": "shelters",
+   "cap": 2000,
+   "beside": 1.6,
+   "offBuildings": true
+  },
+  "shelter": {
+   "tag": "amenity=shelter",
+   "when": {
+    "shelter_type": [
+     "picnic_shelter",
+     "gazebo",
+     "pavilion",
+     "weather_shelter"
+    ]
+   },
+   "pick": "amenity=shelter",
+   "face": "road",
+   "item": "shelters",
+   "cap": 1500,
+   "beside": 3.5,
+   "offBuildings": true
+  },
+  "toilets": {
+   "tag": "amenity=toilets",
+   "unless": {
+    "location": [
+     "roof",
+     "rooftop"
+    ]
+   },
+   "pick": "amenity=toilets",
+   "face": "road",
+   "item": "toilets",
+   "cap": 1000,
+   "beside": 1.5,
+   "offBuildings": true
+  },
+  "memorialStatue": {
+   "tag": "historic=memorial",
+   "when": {
+    "memorial": [
+     "statue",
+     "bust",
+     "sculpture"
+    ]
+   },
+   "pick": "historic=memorial",
+   "face": "road",
+   "item": "statues",
+   "cap": 800,
+   "beside": 2,
+   "offBuildings": true
+  },
+  "artworkStatue": {
+   "tag": "tourism=artwork",
+   "when": {
+    "artwork_type": [
+     "statue",
+     "bust"
+    ]
+   },
+   "pick": "tourism=artwork",
+   "face": "road",
+   "item": "statues",
+   "cap": 800,
+   "beside": 2,
+   "offBuildings": true
+  },
+  "artworkSculpture": {
+   "tag": "tourism=artwork",
+   "when": {
+    "artwork_type": [
+     "sculpture"
+    ]
+   },
+   "pick": "tourism=artwork#sculpture",
+   "face": "any",
+   "item": "statues",
+   "cap": 800,
+   "beside": 3,
+   "offBuildings": true
+  },
+  "lightingMast": {
+   "tag": "man_made=mast",
+   "when": {
+    "tower:type": [
+     "lighting"
+    ]
+   },
+   "unless": {
+    "location": [
+     "roof",
+     "rooftop"
+    ]
+   },
+   "pick": "man_made=mast#lighting",
+   "face": "any",
+   "item": "masts",
+   "cap": 800,
+   "beside": 2,
+   "offBuildings": true
+  },
+  "mast": {
+   "tag": "man_made=mast",
+   "unless": {
+    "location": [
+     "roof",
+     "rooftop"
+    ],
+    "tower:type": [
+     "lighting"
+    ]
+   },
+   "pick": "man_made=mast",
+   "face": "any",
+   "item": "masts",
+   "cap": 800,
+   "beside": 4,
+   "offBuildings": true
+  },
+  "commTower": {
+   "tag": "man_made=tower",
+   "when": {
+    "tower:type": [
+     "communication"
+    ]
+   },
+   "unless": {
+    "location": [
+     "roof",
+     "rooftop"
+    ]
+   },
+   "pick": "man_made=tower",
+   "face": "any",
+   "item": "masts",
+   "cap": 300,
+   "beside": 8,
+   "offBuildings": true
+  },
+  "lookoutTower": {
+   "tag": "man_made=tower",
+   "when": {
+    "tower:type": [
+     "observation"
+    ]
+   },
+   "unless": {
+    "location": [
+     "roof",
+     "rooftop"
+    ]
+   },
+   "pick": "man_made=tower#observation",
+   "face": "road",
+   "item": "masts",
+   "cap": 300,
+   "beside": 6,
+   "offBuildings": true
+  },
+  "oilWell": {
+   "tag": "man_made=petroleum_well",
+   "pick": "man_made=petroleum_well",
+   "face": "any",
+   "item": "oilWells",
+   "cap": 1500,
+   "beside": 9,
+   "offBuildings": true
+  },
+  "bikeStand": {
+   "tag": "amenity=bicycle_parking",
+   "unless": {
+    "bicycle_parking": [
+     "building",
+     "shed",
+     "lockers",
+     "garage_boxes"
+    ],
+    "location": [
+     "underground",
+     "indoor",
+     "roof"
+    ]
+   },
+   "pick": "amenity=bicycle_parking",
+   "face": "road",
+   "item": "bikeStands",
+   "cap": 2000,
+   "beside": 0.9,
+   "offBuildings": true
+  },
+  "windTurbine": {
+   "tag": "power=generator",
+   "when": {
+    "generator:source": [
+     "wind"
+    ]
+   },
+   "unless": {
+    "location": [
+     "roof",
+     "rooftop"
+    ],
+    "generator:place": [
+     "roof"
+    ]
+   },
+   "pick": "power=generator#wind",
+   "face": "none",
+   "item": "windTurbines",
+   "cap": 400,
+   "beside": 25,
+   "offBuildings": true,
+   "fit": {
+    "rotor": 52.4,
+    "hub": 101.4,
+    "min": 0.35
+   },
+   "assembly": {
+    "base": "WIND_TURBINE.tower",
+    "spin": [
+     "WIND_TURBINE.rotor1",
+     "WIND_TURBINE.rotor2",
+     "WIND_TURBINE.rotor3",
+     "WIND_TURBINE.rotor4"
+    ],
+    "note": "as the game's own turbines (driver_training's prefabs): the tower, and on it a rotor model that turns by itself (playAmbient), 101.4 m up and 3.5 m in front of the mast"
+   }
+  },
+  "waterTower": {
+   "tag": "man_made=water_tower",
+   "unless": {
+    "location": [
+     "roof",
+     "rooftop",
+     "underground"
+    ]
+   },
+   "pick": "man_made=water_tower",
+   "face": "none",
+   "item": "masts",
+   "cap": 300,
+   "beside": 4,
+   "offBuildings": true,
+   "areas": true
+  },
+  "billboard": {
+   "tag": "advertising=billboard",
+   "unless": {
+    "location": [
+     "roof",
+     "rooftop",
+     "wall"
+    ]
+   },
+   "pick": "advertising=billboard",
+   "face": "road",
+   "item": "billboards",
+   "cap": 600,
+   "beside": 3,
+   "offBuildings": true
+  },
+  "picnicSite": {
+   "tag": "tourism=picnic_site",
+   "pick": "tourism=picnic_site",
+   "face": "any",
+   "item": "benches",
+   "cap": 1000,
+   "beside": 3,
+   "offBuildings": true
+  },
+  "storageTank": {
+   "tag": "man_made=storage_tank",
+   "unless": {
+    "location": [
+     "roof",
+     "rooftop",
+     "underground"
+    ]
+   },
+   "pick": "man_made=storage_tank",
+   "face": "any",
+   "item": "storageTanks",
+   "cap": 400,
+   "beside": 6,
+   "offBuildings": true,
+   "fit": {
+    "key": "diameter",
+    "rotor": 12.2,
+    "hub": 16,
+    "min": 0.25,
+    "note": "sized by its mapped diameter or height; the model is 12.2 m across, 16 m high"
+   },
+   "areas": true
+  }
+ },
+ "parts": {
+  "PROP_ITEMS.mapng_prop_hydrant": {
+   "tag": "emergency=fire_hydrant",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/hydrant1.dae",
+   "facts": {
+    "name": "mapng_prop_hydrant",
+    "internalName": "mapng_prop_hydrant",
+    "class": "TSForestItemData",
+    "annotation": "OBSTACLES",
+    "radius": 0.2
+   },
+   "ship": true
+  },
+  "PROP_ITEMS.mapng_prop_bin_round": {
+   "tag": "amenity=waste_basket",
+   "shape": "/art/shapes/garage_and_dealership/Clutter/clutter_city_bin_round.dae",
+   "facts": {
+    "name": "mapng_prop_bin_round",
+    "internalName": "mapng_prop_bin_round",
+    "class": "TSForestItemData",
+    "annotation": "OBSTACLES",
+    "radius": 0.3
+   },
+   "ship": true
+  },
+  "PROP_ITEMS.mapng_prop_bin_wcusa": {
+   "tag": "amenity=waste_basket",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/garbage_bin_a.dae",
+   "facts": {
+    "name": "mapng_prop_bin_wcusa",
+    "internalName": "mapng_prop_bin_wcusa",
+    "class": "TSForestItemData",
+    "annotation": "OBSTACLES",
+    "radius": 0.3
+   },
+   "ship": true
+  },
+  "PROP_SHAPES.poleWoodWide": {
+   "tag": "power=pole",
+   "shape": "/levels/automation_test_track/art/shapes/objects/powerpole.dae",
+   "ship": true
+  },
+  "PROP_SHAPES.poleWoodTown": {
+   "tag": "power=minor_line",
+   "shape": "/levels/east_coast_usa/art/shapes/buildings/electrical_pole.dae",
+   "ship": true
+  },
+  "PROP_SHAPES.poleWoodShort": {
+   "tag": "power=pole",
+   "shape": "/levels/johnson_valley/art/shapes/power_lines/electric_pole_02.dae",
+   "ship": true
+  },
+  "PROP_SHAPES.poleWoodArm": {
+   "tag": "power=minor_line",
+   "shape": "/levels/johnson_valley/art/shapes/power_lines/electric_pole_01.dae",
+   "ship": true
+  },
+  "PROP_SHAPES.poleWoodTall": {
+   "tag": "power=pole",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/powerpole4.dae",
+   "ship": true
+  },
+  "PROP_SHAPES.poleSteel": {
+   "tag": "power=pole",
+   "shape": "/levels/johnson_valley/art/shapes/power_lines/metal_pole.dae",
+   "ship": true
+  },
+  "PROP_SHAPES.poleLamp": {
+   "tag": "highway=street_lamp",
+   "shape": "/levels/east_coast_usa/art/shapes/buildings/electrical_pole_lamp.dae",
+   "ship": true
+  },
+  "PROP_SHAPES.signPost": {
+   "tag": "untagged:fencePosts",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/pole_fence2.dae",
+   "ship": true
+  },
+  "PROP_SHAPES.hedge": {
+   "tag": "barrier=hedge",
+   "shape": "/levels/italy/art/shapes/trees/trees_italy/cypress_hedge_3m.dae",
+   "ship": true
+  },
+  "PROP_SHAPES.hotelSign": {
+   "tag": "building=hotel",
+   "shape": "/levels/italy/art/shapes/buildings/italy_billboard_hotel_big.dae",
+   "facts": {
+    "yawOffset": -1.5707963267948966
+   },
+   "ship": true
+  },
+  "PROP_SHAPES.flagWall": {
+   "tag": "untagged:flag",
+   "shape": "/levels/east_coast_usa/art/shapes/buildings/eca_flag_usa.dae",
+   "facts": {
+    "yawOffset": 3.141592653589793
+   },
+   "ship": true
+  },
+  "PROP_SHAPES.cafeSign": {
+   "tag": "amenity=cafe",
+   "shape": "/levels/east_coast_usa/art/shapes/buildings/eca_comsign_cafe.dae",
+   "facts": {
+    "yawOffset": -1.5707963267948966,
+    "scale": 1.6
+   },
+   "ship": true
+  },
+  "PROP_SHAPES.frontSteps": {
+   "tag": "building=house",
+   "shape": "/assets/meshes/architecture/modular/architectural_elements/stairs_platforms/R_HS_A_ST_01_130X60.dae",
+   "ship": true
+  },
+  "PROP_SHAPES.courtFence": {
+   "tag": "barrier=fence",
+   "shape": "/levels/hirochi_raceway/art/shapes/objects/fence_pedestrian.dae",
+   "facts": {
+    "yawOffset": 1.5707963267948966
+   },
+   "ship": true
+  },
+  "PROP_SHAPES.dragTree": {
+   "tag": "highway=raceway",
+   "shape": "/levels/gridmap_v2/art/shapes/grid/s_gm_dragstrip_tree.dae",
+   "ship": true
+  },
+  "PROP_SHAPES.raceTyreWall": {
+   "tag": "highway=raceway",
+   "shape": "/levels/automation_test_track/art/shapes/objects/tirewall.dae",
+   "ship": true
+  },
+  "PROP_SHAPES.raceConcreteWall": {
+   "tag": "highway=raceway",
+   "shape": "/levels/automation_test_track/art/shapes/objects/barrierfence_concrete.dae",
+   "ship": true
+  },
+  "PROP_SHAPES.boatMotorSmall": {
+   "tag": "leisure=marina",
+   "shape": "/levels/italy/art/shapes/buildings/italy_boat_small_a.DAE",
+   "ship": true
+  },
+  "PROP_SHAPES.boatSailB": {
+   "tag": "leisure=marina",
+   "shape": "/levels/italy/art/shapes/buildings/italy_boat_small_b.DAE",
+   "ship": true
+  },
+  "PROP_SHAPES.boatSailC": {
+   "tag": "leisure=marina",
+   "shape": "/levels/italy/art/shapes/buildings/italy_boat_small_c.DAE",
+   "ship": true
+  },
+  "PROP_SHAPES.boatSailD": {
+   "tag": "leisure=marina",
+   "shape": "/levels/italy/art/shapes/buildings/italy_boat_small_d.DAE",
+   "ship": true
+  },
+  "PROP_SHAPES.boatSailE": {
+   "tag": "leisure=marina",
+   "shape": "/levels/italy/art/shapes/buildings/italy_boat_small_e.DAE",
+   "ship": true
+  },
+  "PROP_SHAPES.boatMotorBig": {
+   "tag": "leisure=marina",
+   "shape": "/levels/italy/art/shapes/buildings/italy_boat_big_b.DAE",
+   "ship": true
+  },
+  "PROP_SHAPES.boatBigA": {
+   "tag": "leisure=marina",
+   "shape": "/levels/italy/art/shapes/buildings/italy_boat_big_a.DAE",
+   "ship": true
+  },
+  "PROP_SHAPES.boatBigC": {
+   "tag": "leisure=marina",
+   "shape": "/levels/italy/art/shapes/buildings/italy_boat_big_c.DAE",
+   "ship": true
+  },
+  "PROP_SHAPES.boatBigD": {
+   "tag": "leisure=marina",
+   "shape": "/levels/italy/art/shapes/buildings/italy_boat_big_d.DAE",
+   "ship": true
+  },
+  "PROP_SHAPES.waterTank": {
+   "tag": "man_made=storage_tank",
+   "shape": "/levels/johnson_valley/art/shapes/building/s_watertank.dae",
+   "ship": true
+  },
+  "STREET_LIGHT_SHAPES.arterial": {
+   "tag": "highway=street_lamp",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/pole_light_single.dae",
+   "facts": {
+    "lightHeight": 12.5,
+    "lightForward": 5.3,
+    "radius": 24
+   },
+   "ship": true
+  },
+  "STREET_LIGHT_SHAPES.street": {
+   "tag": "highway=street_lamp",
+   "shape": "/art/shapes/garage_and_dealership/Clutter/eca_lamppost.dae",
+   "facts": {
+    "lightHeight": 7.8,
+    "lightForward": 2.7,
+    "radius": 15
+   },
+   "ship": true
+  },
+  "STREET_LIGHT_SHAPES.path": {
+   "tag": "highway=street_lamp",
+   "shape": "/art/shapes/objects/lamp1.dae",
+   "facts": {
+    "lightHeight": 6.4,
+    "lightForward": 0.8,
+    "radius": 12
+   },
+   "ship": true
+  },
+  "CALMING_SHAPES.bumpModule": {
+   "tag": "traffic_calming=bump",
+   "shape": "/levels/driver_training/art/shapes/objects/speedbump1.dae",
+   "ship": true
+  },
+  "CALMING_SHAPES.bumpCapStart": {
+   "tag": "traffic_calming=bump",
+   "shape": "/levels/driver_training/art/shapes/objects/speedbump2.dae",
+   "ship": true
+  },
+  "CALMING_SHAPES.bumpCapEnd": {
+   "tag": "traffic_calming=bump",
+   "shape": "/levels/driver_training/art/shapes/objects/speedbump3.dae",
+   "ship": true
+  },
+  "CALMING_SHAPES.hump": {
+   "tag": "traffic_calming=hump",
+   "shape": "/levels/gridmap_v2/art/shapes/grid/s_gm_suspension_sbump_4x4_b.dae",
+   "ship": true
+  },
+  "CALMING_SHAPES.table": {
+   "tag": "traffic_calming=table",
+   "shape": "/levels/gridmap_v2/art/shapes/grid/s_gm_suspension_sbump_4x4_c.dae",
+   "ship": true
+  },
+  "BOLLARD_SHAPES.steel": {
+   "tag": "barrier=bollard",
+   "shape": "/art/shapes/objects/bollard_yellow.dae",
+   "ship": true
+  },
+  "BOLLARD_SHAPES.concrete": {
+   "tag": "barrier=bollard",
+   "shape": "/levels/east_coast_usa/art/shapes/clutter/clutter_city_bollard_concrete.dae",
+   "ship": true
+  },
+  "BARRIER_SHAPES.stoneWall": {
+   "tag": "barrier=city_wall",
+   "shape": "/levels/italy/art/shapes/buildings/italy_wall_stone.dae",
+   "ship": true
+  },
+  "BARRIER_SHAPES.concreteWall": {
+   "tag": "barrier=retaining_wall",
+   "shape": "/levels/italy/art/shapes/buildings/italy_wall_concrete.dae",
+   "ship": true
+  },
+  "BARRIER_SHAPES.dryStoneWall": {
+   "tag": "barrier=wall",
+   "shape": "/levels/italy/art/shapes/buildings/italy_rock_wall_a_low.dae",
+   "ship": true
+  },
+  "BARRIER_SHAPES.brickWall": {
+   "tag": "barrier=wall",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/wall_brick1.dae",
+   "ship": true
+  },
+  "BARRIER_SHAPES.railing": {
+   "tag": "barrier=chain",
+   "shape": "/levels/small_island/art/shapes/buildings/si_harbour_railing.DAE",
+   "ship": true
+  },
+  "US_SIGN_SHAPES.speed5": {
+   "tag": "maxspeed=*",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/sign_speed5.dae",
+   "facts": {
+    "post": "signPost",
+    "plateZ": 1.4
+   },
+   "ship": true
+  },
+  "US_SIGN_SHAPES.speed25": {
+   "tag": "maxspeed=*",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/sign_speed25.dae",
+   "facts": {
+    "post": "signPost",
+    "plateZ": 1.4
+   },
+   "ship": true
+  },
+  "US_SIGN_SHAPES.speed30": {
+   "tag": "maxspeed=*",
+   "shape": "/levels/Utah/art/shapes/ut_roadsigns/ut_30_speed_limit.DAE",
+   "ship": true
+  },
+  "US_SIGN_SHAPES.speed60": {
+   "tag": "maxspeed=*",
+   "shape": "/levels/Utah/art/shapes/ut_roadsigns/ut_60_speed_limit.DAE",
+   "ship": true
+  },
+  "US_SIGN_SHAPES.speed70": {
+   "tag": "maxspeed=*",
+   "shape": "/levels/Utah/art/shapes/ut_roadsigns/ut_70_speed_limit.DAE",
+   "ship": true
+  },
+  "US_SIGN_SHAPES.speed80": {
+   "tag": "maxspeed=*",
+   "shape": "/levels/Utah/art/shapes/ut_roadsigns/ut_80_speed_limit.DAE",
+   "ship": true
+  },
+  "US_SIGN_SHAPES.curveLeft": {
+   "tag": "untagged:curveWarningSigns",
+   "shape": "/levels/Utah/art/shapes/ut_roadsigns/ut_curve_left.DAE",
+   "ship": true
+  },
+  "US_SIGN_SHAPES.curveRight": {
+   "tag": "untagged:curveWarningSigns",
+   "shape": "/levels/Utah/art/shapes/ut_roadsigns/ut_curve_right.DAE",
+   "ship": true
+  },
+  "US_SIGN_SHAPES.reverseCurveLeft": {
+   "tag": "untagged:curveWarningSigns",
+   "shape": "/levels/Utah/art/shapes/ut_roadsigns/ut_reverse_curve_left.DAE",
+   "ship": true
+  },
+  "US_SIGN_SHAPES.reverseCurveRight": {
+   "tag": "untagged:curveWarningSigns",
+   "shape": "/levels/Utah/art/shapes/ut_roadsigns/ut_reverse_curve_right.DAE",
+   "ship": true
+  },
+  "US_SIGN_SHAPES.windingLeft": {
+   "tag": "untagged:curveWarningSigns",
+   "shape": "/levels/Utah/art/shapes/ut_roadsigns/ut_winding_road_left.DAE",
+   "ship": true
+  },
+  "US_SIGN_SHAPES.windingRight": {
+   "tag": "untagged:curveWarningSigns",
+   "shape": "/levels/Utah/art/shapes/ut_roadsigns/ut_winding_road_right.DAE",
+   "ship": true
+  },
+  "US_SIGN_SHAPES.chevronLeft": {
+   "tag": "untagged:curveWarningSigns",
+   "shape": "/levels/Utah/art/shapes/ut_roadsigns/ut_chevron_left.DAE",
+   "ship": true
+  },
+  "US_SIGN_SHAPES.chevronRight": {
+   "tag": "untagged:curveWarningSigns",
+   "shape": "/levels/Utah/art/shapes/ut_roadsigns/ut_chevron_right.DAE",
+   "ship": true
+  },
+  "SIGNAL_MAST": {
+   "tag": "crossing=traffic_signals",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/pole_light_signal1.dae",
+   "facts": {
+    "armZ": 7.75,
+    "armFrom": 3.5,
+    "armTo": 7.2,
+    "headZ": 7.2,
+    "lightHeight": 12.5,
+    "lightForward": 5.4,
+    "radius": 24
+   },
+   "ship": true
+  },
+  "SIGNAL_POLE": {
+   "tag": "highway=traffic_signals",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/pole_traffic1.dae",
+   "ship": true
+  },
+  "CARPORT_SHAPE": {
+   "tag": "building=carport",
+   "shape": "/levels/italy/art/shapes/buildings/dealerships/Italy_dealership_carport.dae",
+   "ship": true
+  },
+  "GATE_SHAPES.farm": {
+   "tag": "barrier=gate",
+   "shape": "/levels/hirochi_raceway/art/shapes/objects/farm_gate_metal1.dae",
+   "facts": {
+    "length": 3.67,
+    "origin": "middle",
+    "z": 0
+   }
+  },
+  "GATE_SHAPES.wood": {
+   "tag": "barrier=gate",
+   "shape": "/levels/hirochi_raceway/art/shapes/objects/farm_gate_wood1.dae",
+   "facts": {
+    "length": 1.58,
+    "origin": "end",
+    "z": 0
+   }
+  },
+  "GATE_SHAPES.mesh": {
+   "tag": "barrier=gate",
+   "shape": "/levels/Industrial/art/shapes/buildings/ind_mesh_fence_gate_3m.dae",
+   "facts": {
+    "length": 3,
+    "origin": "end",
+    "z": 1.23
+   }
+  },
+  "GATE_SHAPES.sliding": {
+   "tag": "barrier=sliding_gate",
+   "shape": "/levels/Industrial/art/shapes/buildings/metal_gate.dae",
+   "facts": {
+    "length": 10.5,
+    "origin": "far",
+    "z": 0.14
+   }
+  },
+  "GATE_SHAPES.boom": {
+   "tag": "barrier=lift_gate",
+   "shape": "/levels/italy/art/shapes/buildings/italy_bld_boomgate_4.5m.dae",
+   "facts": {
+    "z": 0.31
+   }
+  },
+  "GATE_SHAPES.boomLong": {
+   "tag": "barrier=lift_gate",
+   "shape": "/levels/italy/art/shapes/buildings/italy_bld_boomgate_6.5m.dae",
+   "facts": {
+    "z": 0.31
+   }
+  },
+  "NATIVE_BARRIER.guardrail": {
+   "tag": "barrier=ditch",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/guardrail1.dae"
+  },
+  "NATIVE_BARRIER.guardrailPost": {
+   "tag": "barrier=guard_rail",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/guardrailpost.dae"
+  },
+  "NATIVE_BARRIER.guardrailEnd": {
+   "tag": "barrier=guard_rail",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/guardrail_end.dae"
+  },
+  "NATIVE_BARRIER.jersey": {
+   "tag": "barrier=jersey_barrier",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/jerseybarrier_3m.dae"
+  },
+  "NATIVE_BARRIER.pedestrianFence": {
+   "tag": "barrier=fence",
+   "shape": "/levels/hirochi_raceway/art/shapes/objects/fence_pedestrian.dae"
+  },
+  "HUMP_SIGN.americas": {
+   "tag": "traffic_calming=hump",
+   "shape": "/levels/east_coast_usa/art/shapes/signs_usa/sign_bump.dae"
+  },
+  "HUMP_SIGN.white": {
+   "tag": "traffic_calming=hump",
+   "shape": "/art/shapes/garage_and_dealership/Clutter/italy_traf_sign_warn_humps.dae"
+  },
+  "SPORTS_LIGHT_POLE": {
+   "tag": "highway=raceway",
+   "shape": "/levels/driver_training/art/shapes/buildings/hr_stadium_lights.dae"
+  },
+  "TUNNEL_LIGHT": {
+   "tag": "tunnel=*",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/ceiling_light_tunnel.dae"
+  },
+  "SIGNAL_HEAD": {
+   "tag": "crossing=traffic_signals",
+   "shape": "/art/shapes/objects/trafficlight_overhead1.dae"
+  },
+  "LOOK_LAMP": {
+   "tag": "highway=street_lamp",
+   "shape": "/art/shapes/objects/lamp1.dae",
+   "facts": {
+    "lightHeight": 6.4,
+    "lightForward": 0.8,
+    "yawOffset": 0
+   },
+   "ship": true
+  },
+  "LOOK_LAMP_EUROPE": {
+   "tag": "highway=street_lamp",
+   "shape": "/levels/east_coast_usa/art/shapes/buildings/eca_lamppost.dae",
+   "facts": {
+    "lightHeight": 7.6,
+    "lightForward": 2.4,
+    "yawOffset": 0,
+    "note": "Ornate cast-iron lamppost for European streetscapes (8.3 m, 2.9 m arm)"
+   },
+   "ship": true
+  },
+  "PROP_SHAPES.towerLattice": {
+   "tag": "power=tower",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/pylon.dae",
+   "ship": true,
+   "facts": {
+    "note": "a high-voltage lattice tower, 29.9 m over its origin, legs 5.9 m below it; cross-arms along Y (streetProps.js POLE_TYPES.tower has its wire fittings)"
+   }
+  },
+  "PROP_ITEMS.mapng_prop_vine_row": {
+   "tag": "landuse=vineyard",
+   "shape": "/levels/italy/art/shapes/trees/trees_italy/grape_vine.dae",
+   "facts": {
+    "name": "mapng_prop_vine_row",
+    "internalName": "mapng_prop_vine_row",
+    "class": "TSForestItemData",
+    "annotation": "NATURE",
+    "radius": 0.5,
+    "length": 5.64
+   },
+   "ship": true
+  },
+  "PROP_ITEMS.mapng_prop_solar_row": {
+   "tag": "power=generator",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/solarpanel.dae",
+   "facts": {
+    "name": "mapng_prop_solar_row",
+    "internalName": "mapng_prop_solar_row",
+    "class": "TSForestItemData",
+    "annotation": "OBSTACLES",
+    "radius": 2,
+    "length": 16
+   },
+   "ship": true
+  },
+  "SUBSTATION.transformer": {
+   "tag": "power=substation",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/substation_transformer.dae",
+   "facts": {
+    "size": [
+     6.35,
+     7.49
+    ]
+   },
+   "ship": true
+  },
+  "SUBSTATION.support": {
+   "tag": "power=substation",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/substation_support.dae",
+   "facts": {
+    "size": [
+     3.7,
+     0.56
+    ]
+   },
+   "ship": true
+  },
+  "SUBSTATION.breaker": {
+   "tag": "power=substation",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/substation_circuitbreaker.dae",
+   "facts": {
+    "size": [
+     11.87,
+     17.51
+    ]
+   },
+   "ship": true
+  },
+  "SUBSTATION.lightning": {
+   "tag": "power=substation",
+   "shape": "/levels/west_coast_usa/art/shapes/objects/substation_lightning.dae",
+   "facts": {
+    "size": [
+     2.14,
+     1.89
+    ]
+   },
+   "ship": true
+  },
+  "SUBSTATION.small": {
+   "tag": "power=substation",
+   "shape": "/levels/west_coast_usa/art/shapes/buildings/transformer_ground.dae",
+   "facts": {
+    "size": [
+     4.1,
+     2.54
+    ]
+   },
+   "ship": true
+  },
+  "WIND_TURBINE.tower": {
+   "tag": "power=generator",
+   "shape": "/levels/driver_training/art/shapes/objects/turbine_tower.dae",
+   "facts": {
+    "note": "its foot at its origin (27 m of it below, for a slope)"
+   },
+   "ship": true
+  },
+  "WIND_TURBINE.rotor1": {
+   "tag": "power=generator",
+   "shape": "/levels/driver_training/art/shapes/objects/turbine_blades1.dae",
+   "facts": {
+    "offset": [
+     0,
+     -3.52027345,
+     101.410286
+    ],
+    "spins": true
+   },
+   "ship": true
+  },
+  "WIND_TURBINE.rotor2": {
+   "tag": "power=generator",
+   "shape": "/levels/driver_training/art/shapes/objects/turbine_blades2.dae",
+   "facts": {
+    "offset": [
+     0,
+     -3.52027345,
+     101.410286
+    ],
+    "spins": true
+   },
+   "ship": true
+  },
+  "WIND_TURBINE.rotor3": {
+   "tag": "power=generator",
+   "shape": "/levels/driver_training/art/shapes/objects/turbine_blades3.dae",
+   "facts": {
+    "offset": [
+     0,
+     -3.52027345,
+     101.410286
+    ],
+    "spins": true
+   },
+   "ship": true
+  },
+  "WIND_TURBINE.rotor4": {
+   "tag": "power=generator",
+   "shape": "/levels/driver_training/art/shapes/objects/turbine_blades4.dae",
+   "facts": {
+    "offset": [
+     0,
+     -3.52027345,
+     101.410286
+    ],
+    "spins": true
+   },
+   "ship": true
+  }
+ }
+}

@@ -1,0 +1,146 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fonts and colours as tailwind.config.js (BeamNG.drive's UI tokens); plain
+   CSS (map controls, popups) reads the same values from these variables. */
+:root {
+  --font-sans: "Noto Sans Variable", "Noto Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Overpass Variable", "Overpass", var(--font-sans);
+  --font-mono: "Overpass Mono Variable", "Overpass Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --brand: #ff6600;
+  --brand-500: #da5706;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #ffffff;
+  color: #111827;
+}
+/* (dark mode: the browser's own scrollbars, select lists and form widgets too, and anything drawn outside the app's root) */
+:root.dark { color-scheme: dark; }
+.dark body { background-color: #111827; color: #f3f4f6; }
+
+/* Leaflet's stylesheet sets Helvetica on the whole map (tooltips, popups,
+   attribution, zoom buttons): the app's text font there too */
+.leaflet-container {
+  font-family: var(--font-sans);
+}
+
+/* Titles in Overpass, as BeamNG's cards and headers (text stays Noto Sans) */
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.dark .custom-scrollbar::-webkit-scrollbar-track {
+  background: #1f2937;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.dark .custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #4b5563;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.dark .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+/* Leaflet */
+.leaflet-container {
+  z-index: 0;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-in {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-10px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.slide-in-from-top-2 {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* 3D Transforms Utility Classes */
+.perspective-500 {
+  perspective: 500px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+@keyframes progress-indeterminate {
+  0% {
+    transform: translateX(-100%);
+  }
+  50% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-progress-indeterminate {
+  animation: progress-indeterminate 2s infinite ease-in-out;
+}
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.zoom-in-95 {
+  animation: zoomIn 0.2s ease-out;
+}

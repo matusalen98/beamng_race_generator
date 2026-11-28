@@ -1,0 +1,6 @@
+{
+  "name": "MapNG Circuit Studio",
+  "description": "Diseña tus propios circuitos de carreras y expórtalos como niveles jugables para BeamNG.drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
